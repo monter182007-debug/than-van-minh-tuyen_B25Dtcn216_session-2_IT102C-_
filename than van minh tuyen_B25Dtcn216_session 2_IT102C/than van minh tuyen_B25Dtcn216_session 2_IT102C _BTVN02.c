@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+
+int main () {
+	
+	int a = 100 , b = 200;
+	int sum = a + b;
+	printf ("Sum : %d ", sum);
+	return 0;
+	
+} 
